@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Học Tập</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:#222;background:#fff}
+header{height:76px;border-bottom:1px solid #ddd;display:flex;align-items:center;justify-content:space-between;padding:0 7%;position:sticky;top:0;background:#fff;z-index:5}
+.logo{font-size:25px;font-weight:700}.nav{display:flex;gap:30px}.nav a{text-decoration:none;color:#222;font-weight:600}.search{border:1px solid #ddd;border-radius:8px;padding:10px 14px;width:170px}
+.hero{background:#f2f6ff;padding:65px 7%;display:flex;align-items:center;justify-content:space-between;min-height:420px}
+.hero-text{max-width:540px}.tag{display:inline-block;padding:8px 14px;border-radius:8px;background:#e1ebff;margin-bottom:15px;font-weight:600}
+h1{font-size:48px;line-height:1.1;margin:10px 0 20px}.hero p{font-size:18px;line-height:1.6}.btn{display:inline-block;background:#222;color:#fff;padding:13px 22px;border-radius:7px;text-decoration:none;margin-top:10px}
+.illustration{width:42%;height:250px;border:2px dashed #999;display:flex;align-items:center;justify-content:center;font-size:24px}
+section{padding:45px 7%}.title{font-size:28px;margin:0 0 25px;border-left:5px solid #222;padding-left:12px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.card{border:1px solid #ddd;border-radius:10px;overflow:hidden;background:#fff}.thumb{height:170px;background:#eee;display:flex;align-items:center;justify-content:center;font-weight:700}.card-content{padding:18px}.card h3{margin-top:0}.card p{line-height:1.5;color:#555}.read{font-weight:600}
+.video{display:grid;grid-template-columns:1.2fr 1fr;gap:35px;align-items:center;border:1px solid #ddd;padding:25px;border-radius:10px}.video-box{height:240px;background:#eee;border:2px dashed #999;display:flex;align-items:center;justify-content:center;font-size:45px}.video p{line-height:1.6;color:#555}
+footer{background:#f2f2f2;padding:30px 7%;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}footer p{line-height:1.5}footer a{display:block;color:#222;margin:8px 0;text-decoration:none}.copy{text-align:center;background:#eee;padding:12px}
+@media(max-width:800px){header{padding:0 5%;height:65px}.nav,.search{display:none}.hero{padding:40px 5%;display:block}.hero-text{max-width:none}h1{font-size:36px}.illustration{width:100%;margin-top:30px;height:190px}section{padding:35px 5%}.grid{grid-template-columns:1fr}.video{grid-template-columns:1fr}.video-box{height:190px}footer{grid-template-columns:1fr;padding:25px 5%}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">WEB HỌC TẬP</div>
+  <nav class="nav">
+    <a href="#">TRANG CHỦ</a><a href="#baiviet">BÀI VIẾT</a><a href="#video">VIDEO</a><a href="#gioithieu">GIỚI THIỆU</a><a href="#lienhe">LIÊN HỆ</a>
+  </nav>
+  <input class="search" placeholder="Tìm kiếm...">
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <span class="tag">CHÀO MỪNG</span>
+    <h1>Học tập dễ dàng mỗi ngày</h1>
+    <p>Chia sẻ kiến thức, tài liệu và video hữu ích giúp bạn học tập hiệu quả hơn.</p>
+    <a class="btn" href="#baiviet">Xem bài viết →</a>
+  </div>
+  <div class="illustration">KHU VỰC HÌNH ẢNH</div>
+</section>
+
+<section id="baiviet">
+  <h2 class="title">Bài viết nổi bật</h2>
+  <div class="grid">
+    <article class="card"><div class="thumb">HÌNH ẢNH</div><div class="card-content"><h3>5 phương pháp học tập hiệu quả</h3><p>Những phương pháp giúp bạn học tập hiệu quả hơn mỗi ngày.</p><a class="read" href="#">Đọc thêm →</a></div></article>
+    <article class="card"><div class="thumb">HÌNH ẢNH</div><div class="card-content"><h3>Ghi chú thông minh với Mindmap</h3><p>Cách hệ thống kiến thức một cách khoa học và dễ nhớ.</p><a class="read" href="#">Đọc thêm →</a></div></article>
+    <article class="card"><div class="thumb">HÌNH ẢNH</div><div class="card-content"><h3>Quản lý thời gian hiệu quả</h3><p>Cách quản lý thời gian giúp bạn làm việc và học tập hiệu quả hơn.</p><a class="read" href="#">Đọc thêm →</a></div></article>
+  </div>
+</section>
+
+<section id="video">
+  <h2 class="title">Video nổi bật</h2>
+  <div class="video"><div class="video-box">▶</div><div><h2>Tiêu đề video nổi bật</h2><p>Video chia sẻ những kiến thức và kỹ năng hữu ích dành cho học tập.</p><a class="btn" href="#">Xem ngay</a></div></div>
+</section>
+</main>
+
+<footer id="gioithieu">
+  <div><h3>VỀ CHÚNG TÔI</h3><p>Website học tập cung cấp các bài viết, tài liệu và video hữu ích cho người học.</p></div>
+  <div><h3>LIÊN KẾT NHANH</h3><a href="#">Trang chủ</a><a href="#baiviet">Bài viết</a><a href="#video">Video</a></div>
+  <div id="lienhe"><h3>LIÊN HỆ</h3><p>Email: contact@webhoctap.vn</p><p>Điện thoại: 0123 456 789</p></div>
+</footer>
+<div class="copy">© 2026 Web Học Tập. All rights reserved.</div>
+</body>
+</html>
